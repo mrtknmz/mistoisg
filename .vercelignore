@@ -1,0 +1,17 @@
+# Local reference PDFs, mock exam archives, audit reports & dev scripts
+efe_akademi_pdfler/
+ornek_sinavlar/
+scripts/
+*.pdf
+*.tsv
+checkpoint.md
+deep-review*.md
+efe-akademi-denetimi.md
+exam-report.md
+icerik-denetimi*.md
+transfer.md
+Baretli Kedi*.png
+
+# The versioned recordings are served from R2. Keep their timing maps in the app.
+public/audio/**/*.mp3
+cloudflare/
